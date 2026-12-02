@@ -17,7 +17,7 @@
 
 本报告展示基于 QRS 指标的中国国债期货择时研究流程。
 - **理论来源**：本项目核心思路参考自中金公司（CICC）量化研究报告 **《金融工程视角下的技术择时艺术》**。
-- **运行环境**：当前运行模式：`static`；当前运行合约：`TL`；输入数据：`auto`；样本区间：`2024-01-02 09:30:00 至 2026-11-27 15:15:00`。
+- **运行环境**：当前运行模式：`static`；当前运行合约：`TL`；输入数据：`auto`；样本区间：`2024-01-02 09:30:00 至 2026-12-01 15:15:00`。
 
 
 ### 2. 核心模型逻辑
@@ -63,13 +63,13 @@ $$
   "compare_lag_days": NaN,
   "ma_short": 10.0,
   "ma_long": 20.0,
-  "cumulative_return": 0.20452062028343154,
-  "annualized_return": 0.07141913636196076,
-  "annualized_volatility": 0.0655735962768697,
-  "sharpe_ratio": 1.0891447231353544,
+  "cumulative_return": 0.19396268834671182,
+  "annualized_return": 0.06795373267932613,
+  "annualized_volatility": 0.06555952942136176,
+  "sharpe_ratio": 1.036519530861432,
   "max_drawdown": -0.060062133241285065,
-  "calmar_ratio": 1.1890875749459595,
-  "win_rate": 0.507820090894844,
+  "calmar_ratio": 1.1313905952414056,
+  "win_rate": 0.50771875,
   "turnover": 63.0
 }
 ```
@@ -78,13 +78,13 @@ $$
 
 | Metric                | QRS Strategy   | Long-only Benchmark   |
 |:----------------------|:---------------|:----------------------|
-| Cumulative Return     | 20.45%         | 14.77%                |
-| Annualized Return     | 7.14%          | 5.35%                 |
+| Cumulative Return     | 19.40%         | 15.78%                |
+| Annualized Return     | 6.80%          | 5.66%                 |
 | Annualized Volatility | 6.56%          | 6.61%                 |
-| Sharpe Ratio          | 1.0891         | 0.8092                |
+| Sharpe Ratio          | 1.0365         | 0.8565                |
 | Max Drawdown          | -6.01%         | -9.72%                |
-| Calmar Ratio          | 1.1891         | 0.5499                |
-| Win Rate              | 50.78%         | 50.62%                |
+| Calmar Ratio          | 1.1314         | 0.5819                |
+| Win Rate              | 50.77%         | 50.63%                |
 | Turnover              | 63.0000        | 0.0000                |
 
 ### 5. Debug 辅助指标
@@ -92,16 +92,16 @@ $$
 | Metric                  | Value               |
 |:------------------------|:--------------------|
 | sample_start            | 2024-01-02 09:30:00 |
-| sample_end              | 2026-11-27 15:15:00 |
-| bar_count               | 36556               |
-| average_position        | 0.2321              |
-| long_ratio              | 60.18%              |
-| short_ratio             | 36.97%              |
+| sample_end              | 2026-12-01 15:15:00 |
+| bar_count               | 36660               |
+| average_position        | 0.2286              |
+| long_ratio              | 60.01%              |
+| short_ratio             | 37.15%              |
 | cash_ratio              | 2.85%               |
 | turnover_count          | 63.0000             |
-| benchmark_annual_return | 5.35%               |
-| strategy_annual_return  | 7.14%               |
-| strategy_sharpe         | 1.0891              |
+| benchmark_annual_return | 5.66%               |
+| strategy_annual_return  | 6.80%               |
+| strategy_sharpe         | 1.0365              |
 | max_drawdown            | -6.01%              |
 
 ### 6. 可视化图表
@@ -138,7 +138,7 @@ Current language: English | [切换到中文](#zh)
 
 This report presents a QRS-based timing workflow for Chinese government bond futures.
 - **Source**: The core logic is inspired by the CICC quantitative research report ***The Art of Technical Timing from a Financial Engineering Perspective***.
-- **Environment**: Current mode: `static`; contract: `TL`; input data: `auto`; sample period: `2024-01-02 09:30:00 to 2026-11-27 15:15:00`.
+- **Environment**: Current mode: `static`; contract: `TL`; input data: `auto`; sample period: `2024-01-02 09:30:00 to 2026-12-01 15:15:00`.
 ### 2. Core Model Logic
 
 #### 2.1 QRS Factor Construction
@@ -173,13 +173,13 @@ Parameters used in this run:
   "compare_lag_days": NaN,
   "ma_short": 10.0,
   "ma_long": 20.0,
-  "cumulative_return": 0.20452062028343154,
-  "annualized_return": 0.07141913636196076,
-  "annualized_volatility": 0.0655735962768697,
-  "sharpe_ratio": 1.0891447231353544,
+  "cumulative_return": 0.19396268834671182,
+  "annualized_return": 0.06795373267932613,
+  "annualized_volatility": 0.06555952942136176,
+  "sharpe_ratio": 1.036519530861432,
   "max_drawdown": -0.060062133241285065,
-  "calmar_ratio": 1.1890875749459595,
-  "win_rate": 0.507820090894844,
+  "calmar_ratio": 1.1313905952414056,
+  "win_rate": 0.50771875,
   "turnover": 63.0
 }
 ```
@@ -188,13 +188,13 @@ Parameters used in this run:
 
 | Metric                | QRS Strategy   | Long-only Benchmark   |
 |:----------------------|:---------------|:----------------------|
-| Cumulative Return     | 20.45%         | 14.77%                |
-| Annualized Return     | 7.14%          | 5.35%                 |
+| Cumulative Return     | 19.40%         | 15.78%                |
+| Annualized Return     | 6.80%          | 5.66%                 |
 | Annualized Volatility | 6.56%          | 6.61%                 |
-| Sharpe Ratio          | 1.0891         | 0.8092                |
+| Sharpe Ratio          | 1.0365         | 0.8565                |
 | Max Drawdown          | -6.01%         | -9.72%                |
-| Calmar Ratio          | 1.1891         | 0.5499                |
-| Win Rate              | 50.78%         | 50.62%                |
+| Calmar Ratio          | 1.1314         | 0.5819                |
+| Win Rate              | 50.77%         | 50.63%                |
 | Turnover              | 63.0000        | 0.0000                |
 
 ### 5. Debug Metrics
@@ -202,16 +202,16 @@ Parameters used in this run:
 | Metric                  | Value               |
 |:------------------------|:--------------------|
 | sample_start            | 2024-01-02 09:30:00 |
-| sample_end              | 2026-11-27 15:15:00 |
-| bar_count               | 36556               |
-| average_position        | 0.2321              |
-| long_ratio              | 60.18%              |
-| short_ratio             | 36.97%              |
+| sample_end              | 2026-12-01 15:15:00 |
+| bar_count               | 36660               |
+| average_position        | 0.2286              |
+| long_ratio              | 60.01%              |
+| short_ratio             | 37.15%              |
 | cash_ratio              | 2.85%               |
 | turnover_count          | 63.0000             |
-| benchmark_annual_return | 5.35%               |
-| strategy_annual_return  | 7.14%               |
-| strategy_sharpe         | 1.0891              |
+| benchmark_annual_return | 5.66%               |
+| strategy_annual_return  | 6.80%               |
+| strategy_sharpe         | 1.0365              |
 | max_drawdown            | -6.01%              |
 
 ### 6. Visualization
