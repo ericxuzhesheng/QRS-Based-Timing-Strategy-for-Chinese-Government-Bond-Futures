@@ -226,6 +226,7 @@ $$
 
 
 
+
 > 原“动态模式更稳定、TL 明显更优”的解释已撤回。修复时点、换月与成本后的后段结果才可用于评价该方法。
 
 ### 4.2 可视化对比 (Visual Comparison)
@@ -357,6 +358,7 @@ Based on backtest data from 2024-01-02 to 2026-07-29 (`fast-mode` parameters):
 | **T** | **Dynamic WF (Out-of-sample)** | -1.12% | -0.4845 | -5.94% | 50.26% |
 | **TL** | **Static Grid (In-sample)** | 6.84% | 1.0473 | -6.01% | 50.78% |
 | **TL** | **Dynamic WF (Out-of-sample)** | -0.88% | -0.1354 | -10.48% | 50.61% |
+
 
 
 

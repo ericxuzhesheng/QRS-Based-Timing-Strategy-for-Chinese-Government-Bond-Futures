@@ -2,10 +2,10 @@
   "tl_daily": {
     "contract": "TL",
     "frequency": "daily",
-    "last_updated": "2026-12-16T04:12:30.189042",
+    "last_updated": "2026-12-16T19:21:32.832090",
     "date_start": "2024-01-02",
-    "date_end": "2026-12-15",
-    "row_count": 715
+    "date_end": "2026-12-16",
+    "row_count": 716
   },
   "tl_5min": {
     "contract": "TL",
@@ -26,9 +26,9 @@
   "t_daily": {
     "contract": "T",
     "frequency": "daily",
-    "last_updated": "2026-12-16T04:12:26.284557",
+    "last_updated": "2026-12-16T19:21:28.859122",
     "date_start": "2024-01-02",
-    "date_end": "2026-12-15",
-    "row_count": 715
+    "date_end": "2026-12-16",
+    "row_count": 716
   }
 }
