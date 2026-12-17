@@ -2,33 +2,33 @@
   "tl_daily": {
     "contract": "TL",
     "frequency": "daily",
-    "last_updated": "2026-12-16T19:21:32.832090",
+    "last_updated": "2026-12-17T15:41:11.972704",
     "date_start": "2024-01-02",
-    "date_end": "2026-12-16",
-    "row_count": 716
+    "date_end": "2026-12-17",
+    "row_count": 717
   },
   "tl_5min": {
     "contract": "TL",
     "frequency": "5min",
-    "last_updated": "2026-12-16T04:12:28.251973",
+    "last_updated": "2026-12-17T15:41:10.517037",
     "date_start": "2024-01-02",
-    "date_end": "2026-12-15",
-    "row_count": 37180
+    "date_end": "2026-12-16",
+    "row_count": 37232
   },
   "t_5min": {
     "contract": "T",
     "frequency": "5min",
-    "last_updated": "2026-12-16T04:12:25.299898",
+    "last_updated": "2026-12-17T15:41:08.310268",
     "date_start": "2024-01-02",
-    "date_end": "2026-12-15",
-    "row_count": 37180
+    "date_end": "2026-12-16",
+    "row_count": 37232
   },
   "t_daily": {
     "contract": "T",
     "frequency": "daily",
-    "last_updated": "2026-12-16T19:21:28.859122",
+    "last_updated": "2026-12-17T15:41:09.029086",
     "date_start": "2024-01-02",
-    "date_end": "2026-12-16",
-    "row_count": 716
+    "date_end": "2026-12-17",
+    "row_count": 717
   }
 }
