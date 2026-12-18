@@ -5,12 +5,12 @@
   "compare_lag_days": null,
   "ma_short": 10.0,
   "ma_long": 20.0,
-  "cumulative_return": 0.07411990558717463,
-  "annualized_return": 0.0263967525116481,
-  "annualized_volatility": 0.0229536209651633,
-  "sharpe_ratio": 1.1500038513187283,
+  "cumulative_return": 0.07494469615562727,
+  "annualized_return": 0.0266402254629737,
+  "annualized_volatility": 0.022943471877237206,
+  "sharpe_ratio": 1.1611244194216368,
   "max_drawdown": -0.024758418956667638,
-  "calmar_ratio": 1.0661727858248091,
-  "win_rate": 0.5079532009990798,
+  "calmar_ratio": 1.0760067316737638,
+  "win_rate": 0.5080563121451777,
   "turnover": 73.0
 }
