@@ -121,10 +121,11 @@ $$
 
 | 合约 (Asset) | 模式 (Method) | 年化收益 (Ann. Ret) | 夏普比率 (Sharpe) | 最大回撤 (MaxDD) | 胜率 (Win Rate) |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **T** | **Static Grid (In-sample)** | 2.56% | 1.1193 | -2.48% | 50.79% |
-| **T** | **Dynamic WF (Out-of-sample)** | -1.17% | -0.5078 | -5.94% | 50.24% |
-| **TL** | **Static Grid (In-sample)** | 6.64% | 1.0178 | -6.01% | 50.76% |
-| **TL** | **Dynamic WF (Out-of-sample)** | -1.27% | -0.1946 | -10.48% | 50.54% |
+| **T** | **Static Grid (In-sample)** | 2.53% | 1.1068 | -2.48% | 50.78% |
+| **T** | **Dynamic WF (Out-of-sample)** | -1.14% | -0.4949 | -5.94% | 50.24% |
+| **TL** | **Static Grid (In-sample)** | 6.57% | 1.0080 | -6.01% | 50.75% |
+| **TL** | **Dynamic WF (Out-of-sample)** | -1.33% | -0.2041 | -10.48% | 50.54% |
+
 
 
 
@@ -361,10 +362,11 @@ Based on backtest data from 2024-01-02 to 2026-07-29 (`fast-mode` parameters):
 
 | Asset | Method | Ann. Return | Sharpe Ratio | Max Drawdown | Win Rate |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| **T** | **Static Grid (In-sample)** | 2.56% | 1.1193 | -2.48% | 50.79% |
-| **T** | **Dynamic WF (Out-of-sample)** | -1.17% | -0.5078 | -5.94% | 50.24% |
-| **TL** | **Static Grid (In-sample)** | 6.64% | 1.0178 | -6.01% | 50.76% |
-| **TL** | **Dynamic WF (Out-of-sample)** | -1.27% | -0.1946 | -10.48% | 50.54% |
+| **T** | **Static Grid (In-sample)** | 2.53% | 1.1068 | -2.48% | 50.78% |
+| **T** | **Dynamic WF (Out-of-sample)** | -1.14% | -0.4949 | -5.94% | 50.24% |
+| **TL** | **Static Grid (In-sample)** | 6.57% | 1.0080 | -6.01% | 50.75% |
+| **TL** | **Dynamic WF (Out-of-sample)** | -1.33% | -0.2041 | -10.48% | 50.54% |
+
 
 
 
